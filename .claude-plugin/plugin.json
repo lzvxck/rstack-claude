@@ -1,0 +1,9 @@
+{
+  "name": "rstack",
+  "displayName": "rstack (research paper stack)",
+  "version": "0.1.0",
+  "description": "Rigorous agent workflows for writing AI/ML research papers. Human in the loop through the research brief, then autonomous through experiments, drafting, adversarial multi-model review, and an arXiv-ready LaTeX build. Structural sibling of pstack, for papers instead of code.",
+  "author": { "name": "lioarce" },
+  "license": "MIT",
+  "keywords": ["research", "paper", "arxiv", "latex", "self-improving-agents", "peer-review", "subagents"]
+}

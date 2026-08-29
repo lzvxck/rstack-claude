@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{natbib}
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{cleveref}
+
+\graphicspath{{figures/}}
+
+\title{TITLE}
+\author{AUTHOR \\ \texttt{email}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Five sentences of work. The problem. The gap. What we did. What we found, with the number. What it means.
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/related-work}
+\input{sections/method}
+\input{sections/experiments}
+\input{sections/results}
+\input{sections/limitations}
+\input{sections/conclusion}
+
+\section*{Reproducibility}
+\input{sections/reproducibility}
+
+\section*{Disclosure of AI assistance}
+\input{sections/disclosure}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\input{sections/appendix}
+
+\end{document}

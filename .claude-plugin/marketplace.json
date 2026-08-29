@@ -1,0 +1,11 @@
+{
+  "name": "research-agents",
+  "owner": { "name": "lioarce" },
+  "plugins": [
+    {
+      "name": "rstack",
+      "source": "./",
+      "description": "Agent workflows for writing AI/ML research papers. Human in the loop through the research brief, then autonomous through experiments, drafting, adversarial multi-model review, and an arXiv-ready build."
+    }
+  ]
+}
